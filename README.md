@@ -1,5 +1,16 @@
 # workout-claw
 
+> [!NOTE]
+> **Archived on June 8, 2026.** This repository is frozen and read-only.
+
+**Vision.** A local gym workout log that an AI agent can write to and read from, kept as plain JSON files on your own machine.
+
+**What it did.** It logged gym sessions from short text input, tagged each exercise with a muscle group, and computed personal records and volume per muscle group.
+
+**Why it was retired.** Its code was consolidated into lifekit-health on June 8, 2026. The reference deployment now records workouts in [wger](https://github.com/wger-project/wger).
+
+**Successor.** [lifekit-health](https://github.com/lifekit-hq/lifekit-health), which keeps this code under `workout/`.
+
 > Local-first gym workout tracker. CLI + skill manifest, designed for LLM agent invocation. No cloud account, no daemon, no DB.
 
 `workout-claw` is a tiny CLI that logs gym sessions to plain JSON files on disk. It's built to be invoked by an LLM agent (Claude, GPT, etc.) through a SKILL.md contract — but it's perfectly usable from a terminal directly. Sister project to [`nutrition-claw`](https://github.com/Pita/nutrition-claw).
